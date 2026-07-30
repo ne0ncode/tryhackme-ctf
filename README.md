@@ -1,6 +1,6 @@
-# 🛡️ TryHackMe Free CTF Labs Collection
+# TryHackMe Free CTF Labs Collection
 
-## 📖 Description
+## Description
 
 This repository contains a curated collection of **119 FREE Capture The Flag (CTF)** rooms available on **TryHackMe**. These labs are organized by difficulty to help learners build practical cybersecurity and penetration testing skills through hands-on challenges.
 
@@ -10,7 +10,7 @@ Whether you're a beginner learning Linux, networking, web exploitation, privileg
 
 ---
 
-# 🎯 Learning Objectives
+# Learning Objectives
 
 By completing these labs, you will gain experience with:
 
@@ -257,7 +257,7 @@ Topics include:
 
 ---
 
-# 📚 Recommended Learning Path
+#  Recommended Learning Path
 
 1. Complete all Easy rooms.
 2. Practice Linux and Windows privilege escalation.
@@ -274,7 +274,7 @@ Topics include:
 
 
 
-# ⭐ Contributing
+#  Contributing
 
 Contributions are welcome!
 
