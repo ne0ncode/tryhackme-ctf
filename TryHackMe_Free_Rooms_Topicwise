@@ -1,0 +1,211 @@
+================================================================================
+                    FREE ROOMS COLLECTION
+                       TryHackMe Free Rooms
+        Hand-picked free rooms across 8 core topics
+        
+        Total: 127 rooms across 8 topics
+        Website: tryhackme.com
+================================================================================
+
+================================================================================
+01 NETWORKING - 29 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/whatisnetworking
+2. https://tryhackme.com/room/bruteit
+3. https://tryhackme.com/room/networkservices-aoc2025-jnsoqbxgky
+4. https://tryhackme.com/room/brooklynninenine
+5. https://tryhackme.com/room/agentsudoctf
+6. https://tryhackme.com/room/cowboyhacker
+7. https://tryhackme.com/room/networksecurityessentials
+8. https://tryhackme.com/room/furthernmap
+9. https://tryhackme.com/room/hijack
+10. https://tryhackme.com/room/networkservices2
+11. https://tryhackme.com/room/guidedpentestinfrastructure
+12. https://tryhackme.com/room/networkingconcepts
+13. https://tryhackme.com/room/networkservices
+14. https://tryhackme.com/room/layer2
+15. https://tryhackme.com/room/introtonetworking
+16. https://tryhackme.com/room/networktrafficbasics
+17. https://tryhackme.com/room/nmap02
+18. https://tryhackme.com/room/beginnerpathintro
+19. https://tryhackme.com/room/passiverecon
+20. https://tryhackme.com/room/bugged
+21. https://tryhackme.com/room/publisher
+22. https://tryhackme.com/room/lookup
+23. https://tryhackme.com/room/chillhack
+24. https://tryhackme.com/room/printerhacking101
+25. https://tryhackme.com/room/activerecon
+26. https://tryhackme.com/room/hydra
+27. https://tryhackme.com/room/openvpn
+28. https://tryhackme.com/room/dnsindetail
+29. https://tryhackme.com/room/lianyu
+
+================================================================================
+02 TOOLING - 11 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/cyberchefbasics
+2. https://tryhackme.com/room/ctfcollectionvol1
+3. https://tryhackme.com/room/burpsuiterepeater
+4. https://tryhackme.com/room/becomeahackeroa
+5. https://tryhackme.com/room/furthernmap
+6. https://tryhackme.com/room/ohsint
+7. https://tryhackme.com/room/cyberthreatintel
+8. https://tryhackme.com/room/pythonbasics
+9. https://tryhackme.com/room/customtoolingpython
+10. https://tryhackme.com/room/metasploitintro
+11. https://tryhackme.com/room/searchskills
+
+================================================================================
+03 ACTIVE DIRECTORY - 9 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/adbasicenumeration
+2. https://tryhackme.com/room/vulnnetroasted
+3. https://tryhackme.com/room/soupedecode01
+4. https://tryhackme.com/room/postexploit
+5. https://tryhackme.com/room/monitoringactivedirectory
+6. https://tryhackme.com/room/introtoactivedirectoryauthentication
+7. https://tryhackme.com/room/attacktivedirectory
+8. https://tryhackme.com/room/adcertificatetemplates
+9. https://tryhackme.com/room/introductiontoactivedirectorybreaching
+
+================================================================================
+04 WINDOWS - 17 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/ice
+2. https://tryhackme.com/room/introductiontoedrs
+3. https://tryhackme.com/room/introtosiem
+4. https://tryhackme.com/room/windowsloggingforsoc
+5. https://tryhackme.com/room/defensivesecurityintroQR
+6. https://tryhackme.com/room/windowsapi
+7. https://tryhackme.com/room/windowscommandline
+8. https://tryhackme.com/room/blue
+9. https://tryhackme.com/room/pyramidofpainax
+10. https://tryhackme.com/room/investigatingwindows
+11. https://tryhackme.com/room/introtoendpointsecurity
+12. https://tryhackme.com/room/servidae
+13. https://tryhackme.com/room/operatingsystemsintroduction
+14. https://tryhackme.com/room/blaster
+15. https://tryhackme.com/room/vulnerabilities101
+16. https://tryhackme.com/room/blueprint
+17. https://tryhackme.com/room/atlas
+
+================================================================================
+05 MALWARE - 12 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/historyofmalware
+2. https://tryhackme.com/room/malmalintroductory
+3. https://tryhackme.com/room/htapowershell-aoc2025-p2l5k8j1h4
+4. https://tryhackme.com/room/parrotpost
+5. https://tryhackme.com/room/malresearching
+6. https://tryhackme.com/room/malwareclassification
+7. https://tryhackme.com/room/x8664arch
+8. https://tryhackme.com/room/commonattacks
+9. https://tryhackme.com/room/androidmalwareanalysis
+10. https://tryhackme.com/room/phishingemails2rytmuv
+11. https://tryhackme.com/room/introtoav
+12. https://tryhackme.com/room/phishingemails1tryoe
+
+================================================================================
+06 REVERSE ENGINEERING - 7 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/x8664arch
+2. https://tryhackme.com/room/malmalintroductory
+3. https://tryhackme.com/room/valleype
+4. https://tryhackme.com/room/androidmalwareanalysis
+5. https://tryhackme.com/room/mma
+6. https://tryhackme.com/room/0x41haz
+7. https://tryhackme.com/room/dearqa
+
+================================================================================
+07 WEB - 21 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/introwebapplicationsecurity
+2. https://tryhackme.com/room/webhackingusingcurl-aoc2025-w8q1a4s7d0
+3. https://tryhackme.com/room/race-conditions-aoc2025-d7f0g3h6j9
+4. https://tryhackme.com/room/xss-aoc2025-c5j8b1m4t6
+5. https://tryhackme.com/room/nosqlinjectiontutorial
+6. https://tryhackme.com/room/agentsudoctf
+7. https://tryhackme.com/room/webapplicationbasics
+8. https://tryhackme.com/room/websecurityessentials
+9. https://tryhackme.com/room/httpindetail
+10. https://tryhackme.com/room/writingpentestreports
+11. https://tryhackme.com/room/guidedpentestweb
+12. https://tryhackme.com/room/juicydetails
+13. https://tryhackme.com/room/colddboxeasy
+14. https://tryhackme.com/room/detectingwebattacks
+15. https://tryhackme.com/room/breakingcryptothesimpleway
+16. https://tryhackme.com/room/vulnerabilities101
+17. https://tryhackme.com/room/picklerick
+18. https://tryhackme.com/room/cyborgt8
+19. https://tryhackme.com/room/ffuf
+20. https://tryhackme.com/room/basicpentestingjt
+21. https://tryhackme.com/room/techsupp0rt1
+
+================================================================================
+08 FORENSICS - 21 FREE ROOMS
+================================================================================
+
+1. https://tryhackme.com/room/parrotpost
+2. https://tryhackme.com/room/linuxfilesystemanalysis
+3. https://tryhackme.com/room/h4cked
+4. https://tryhackme.com/room/memoryanalysisintroduction
+5. https://tryhackme.com/room/introtocoldsystemforensics
+6. https://tryhackme.com/room/c4ptur3th3fl4g
+7. https://tryhackme.com/room/linuxincidentsurface
+8. https://tryhackme.com/room/macosforensicsbasics
+9. https://tryhackme.com/room/introductoryroomdfirmodule
+10. https://tryhackme.com/room/critical
+11. https://tryhackme.com/room/introtoendpointsecurity
+12. https://tryhackme.com/room/introdigitalforensics
+13. https://tryhackme.com/room/investigatingwindows
+14. https://tryhackme.com/room/irplaybooks
+15. https://tryhackme.com/room/crackthehash
+16. https://tryhackme.com/room/forensicimaging
+17. https://tryhackme.com/room/mobileacquisition
+18. https://tryhackme.com/room/caseb4dm755
+19. https://tryhackme.com/room/memoryforensics
+20. https://tryhackme.com/room/introtologs
+21. https://tryhackme.com/room/autopsy2ze0
+
+================================================================================
+SUMMARY
+================================================================================
+
+Total Rooms by Topic:
+  01 Networking:           29 rooms
+  02 Tooling:              11 rooms
+  03 Active Directory:      9 rooms
+  04 Windows:              17 rooms
+  05 Malware:              12 rooms
+  06 Reverse Engineering:   7 rooms
+  07 Web:                  21 rooms
+  08 Forensics:            21 rooms
+  
+TOTAL:                    127 FREE ROOMS
+
+Source: tryhackme.com
+Hand-picked free rooms for learning cybersecurity
+
+================================================================================
+TIPS FOR USING THIS LIST:
+================================================================================
+
+1. Start with beginner-friendly rooms first
+2. Follow rooms in order within each topic for progression
+3. Complete hands-on labs to reinforce learning
+4. Join the TryHackMe community for support
+5. Track your progress and achievements
+6. Mix topics based on your learning goals
+7. Revisit difficult rooms after gaining more experience
+8. Create writeups of rooms you complete
+9. Share your learning journey with others
+10. Set learning goals (e.g., complete 1 room per day/week)
+
+================================================================================
